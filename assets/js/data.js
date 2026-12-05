@@ -52,9 +52,9 @@ const BILTIS = {
      רשימה ריקה [] מציגה בלוק "התאריכים הבאים בדרך".            */
   shows: [
     { date: "2026-12-24", time: "22:00", title: "הבילתיס'",
-      venue: "בלייז בר", city: "ירושלים", tickets: null },
+      venue: "בלייז בר", city: "ירושלים", tickets: null, note: "כניסה חופשית" },
     { date: "2026-12-31", time: "21:00", title: "הבילתיס'",
-      venue: "סטארט-אפ גלרי", city: "רשפון", tickets: null },
+      venue: "סטארט-אפ גלרי", city: "רשפון", tickets: null, note: "כניסה חופשית" },
     { date: "2027-01-28", time: "20:30", title: "הבילתיס'",
       venue: "פאב הארובה", city: "קיבוץ המעפיל", tickets: null, note: "כניסה חופשית" },
     { date: "2027-02-11", time: "20:30", title: "הבילתיס'",
